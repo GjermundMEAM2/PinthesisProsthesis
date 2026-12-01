@@ -1,0 +1,6 @@
+*.png
+*.csv
+*.xlsx
+*.tex
+Tensile Tests/
+__pycache__/
